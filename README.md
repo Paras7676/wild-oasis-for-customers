@@ -1,6 +1,25 @@
 ## Deplyed on https://vercel.com/wildoasis/wild-oasis-for-customers
 Go and test !!
 
+
+## Features
+
+- Browse luxury cabins
+- Real-time availability checking
+- User authentication with Google
+- Create, edit, and cancel reservations
+- Responsive design
+- Server Actions and React Server Components
+
+## Tech Stack
+
+- Next.js 14
+- React
+- Supabase
+- NextAuth
+- Tailwind CSS
+
+
 See below on how to run it on your system
 ## Getting Started
 
